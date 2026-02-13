@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ration Card Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <style>
+      body {
+        background-color: #f7fafc;
+        font-family: "Inter", sans-serif;
+      }
+      .btn-container {
+        margin-top: 50px;
+      }
+      .btn-navy {
+        background-color: #373c7d;
+        color: #fff;
+      }
+
+      .btn-navy:hover {
+        background-color: #2f346b;
+        color: #fff;
+      }
+
+      .hero {
+        height: 80vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+          url("./images/vol-hero.png") no-repeat;
+        background-size: cover;
+        background-position: center;
+        border-radius: 15px;
+      }
+      .logo-img {
+        width: 40px;
+        height: 45px;
+        object-fit: contain;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav
+        class="navbar navbar-expand-lg card-shadow-sm"
+        style="background-color: #f7fafc"
+      >
+        <div class="container">
+          <a
+            class="navbar-brand d-flex align-items-center gap-2 rounded-pill"
+            href="#"
+          >
+            <img
+              src="./images/logo.jpg"
+              class="rounded-pill logo-img"
+              alt="logo"
+            />
+            <span class="fw-bold">HopeHands Foundation</span>
+          </a>
+
+          <div class="collapse navbar-collapse justify-content-end">
+            <ul class="navbar-nav align-items-center gap-3">
+              <li class="nav-item">
+                <a class="nav-link" href="./index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./causes.html">Causes</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./donate.html">Donate</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./contact.html">Contact</a>
+              </li>
+              <li class="nav-item">
+                <button class="btn btn-navy px-4">
+                  <a
+                    href="./volunteer.html"
+                    class="text-white text-decoration-none"
+                    >Donate Now</a
+                  >
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Hero Section -->
+    <main>
+      <!-- Section 1 -->
+      <section class="py-5">
+        <div class="container">
+          <h2 class="fw-bold mb-3">Make A Difference Today</h2>
+          <p>
+            Your generous donation will help us continue our mission to support
+            communities in need. Choose an amount below or enter a custom amount
+            to make a secure donation.
+          </p>
+        </div>
+      </section>
+      <!-- Section 2 -->
+      >
+
+      <section class="container py-5">
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <form class="needs-validation" novalidate>
+              <!-- Name -->
+              <div class="mb-3">
+                <input
+                  type="text"
+                  class="form-control bg-light rounded-3"
+                  placeholder="Name"
+                  required
+                />
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+
+              <!-- Email -->
+              <div class="mb-3">
+                <input
+                  type="email"
+                  class="form-control bg-light rounded-3"
+                  placeholder="Email"
+                  required
+                />
+                <div class="invalid-feedback">Please enter a valid email.</div>
+              </div>
+
+              <!-- Mobile -->
+              <div class="mb-3">
+                <input
+                  type="tel"
+                  class="form-control bg-light rounded-3"
+                  placeholder="Mobile No"
+                  pattern="[0-9]{10}"
+                  required
+                />
+                <div class="invalid-feedback">
+                  Please enter a valid 10-digit mobile number.
+                </div>
+              </div>
+              <div class="container my-5">
+                <h4 class="fw-bold mb-4 text-center">Donation Amount</h4>
+
+                <div class="row g-3 justify-content-center">
+                  <div class="col-6 col-md-4">
+                    <button class="btn btn-outline-dark w-100 py-3">
+                      ₹1000
+                    </button>
+                  </div>
+
+                  <div class="col-6 col-md-4">
+                    <button class="btn btn-outline-dark w-100 py-3">
+                      ₹2000
+                    </button>
+                  </div>
+
+                  <div class="col-6 col-md-4">
+                    <button class="btn btn-outline-dark w-100 py-3">
+                      ₹5000
+                    </button>
+                  </div>
+
+                  <div class="col-6 col-md-4">
+                    <button class="btn btn-outline-dark w-100 py-3">
+                      ₹10000
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Cause -->
+              <div class="mb-3">
+                <select class="form-select bg-light rounded-3" required>
+                  <option value="" selected disabled>Cause</option>
+                  <option>For Children</option>
+                  <option>Women</option>
+                  <option>Orphans</option>
+                  <option>Specially Abled</option>
+                </select>
+                <div class="invalid-feedback">Please select a period.</div>
+              </div>
+
+              <!-- Submit -->
+              <button class="btn btn-navy w-100 rounded-3" type="submit">
+                Donate Securely
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+    </main>
+    <!-- Footer -->
+    <footer class="py-4 text-muted" style="background-color: #dbdee3">
+      <div class="container text-center">
+        <div class="d-flex justify-content-around mb-3">
+          <span>About Us</span>
+          <span>Our Programs</span>
+          <span>Volunteer</span>
+          <span>Donate</span>
+        </div>
+        <div class="d-flex gap-3 fs-6 justify-content-center mb-3">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-linkedin"></i>
+        </div>
+        <div>© 2026 HopeHands Foundation. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      (() => {
+        "use strict";
+        const forms = document.querySelectorAll(".needs-validation");
+        const btn = document.getElementById("volunteerBtn");
+
+        btn.addEventListener("click", function () {
+          this.textContent = "You are added to our team";
+          this.disabled = true;
+        });
+        Array.from(forms).forEach((form) => {
+          form.addEventListener(
+            "submit",
+            (event) => {
+              if (!form.checkValidity()) {
+                event.preventDefault();
+                event.stopPropagation();
+              }
+              form.classList.add("was-validated");
+            },
+            false,
+          );
+        });
+      })();
+    </script>
+  </body>
+</html>

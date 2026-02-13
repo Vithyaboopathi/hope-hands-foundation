@@ -1,0 +1,56 @@
+/* Remove horizontal scroll */
+body {
+  overflow-x: hidden;
+}
+
+/* Blog box */
+.blog-box {
+  width: 100%;
+}
+
+/* Image styling */
+.blog-box img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Desktop only fixed height */
+@media (min-width: 992px) {
+  .blog-box {
+    min-height: 488px;
+    display: flex;
+    align-items: center;
+  }
+
+  .blog-box img {
+    height: 350px;
+  }
+}
+
+/* Mobile improvements */
+@media (max-width: 991px) {
+  .blog-box {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .blog-box img {
+    height: auto;
+  }
+
+  .blog-box button {
+    width: 100%;
+  }
+}
+
+/* Navy Button */
+.btn-navy {
+  background-color: #001f3f;
+  color: #fff;
+}
+
+.btn-navy:hover {
+  background-color: #001635;
+  color: #fff;
+}

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ration Card Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <style>
+      body {
+        background-color: #f7fafc;
+        font-family: "Inter", sans-serif;
+      }
+      .btn-container {
+        margin-top: 50px;
+      }
+      .btn-navy {
+        background-color: #373c7d;
+        color: #fff;
+      }
+
+      .btn-navy:hover {
+        background-color: #2f346b;
+        color: #fff;
+      }
+
+      .hero {
+        height: 80vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+          url("./images/contact.png") no-repeat;
+        background-size: cover;
+        background-position: center;
+        border-radius: 15px;
+      }
+      .logo-img {
+        width: 40px;
+        height: 45px;
+        object-fit: contain;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav
+        class="navbar navbar-expand-lg card-shadow-sm"
+        style="background-color: #f7fafc"
+      >
+        <div class="container">
+          <a
+            class="navbar-brand d-flex align-items-center gap-2 rounded-pill"
+            href="#"
+          >
+            <img
+              src="./images/logo.jpg"
+              class="rounded-pill logo-img"
+              alt="logo"
+            />
+            <span class="fw-bold">HopeHands Foundation</span>
+          </a>
+
+          <div class="collapse navbar-collapse justify-content-end">
+            <ul class="navbar-nav align-items-center gap-3">
+              <li class="nav-item">
+                <a class="nav-link" href="./index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./causes.html">Causes</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./donate.html">Donate</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./contact.html">Contact</a>
+              </li>
+              <li class="nav-item">
+                <button class="btn btn-navy px-4">
+                  <a href="./volunteer.html" class="text-white text-decoration-none"
+                    >Donate Now</a
+                  >
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Hero Section -->
+    <main>
+      <section
+        class="hero d-flex align-items-center justify-content-center text-center text-white p-2"
+      >
+        <div class="container">
+          
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1 -->
+      <section class="py-5">
+        <div class="container text-center">
+          <h2 class="fw-bold mb-3">Thank You for Making A Difference</h2>
+          <h5>Your Impact</h5>
+          <p>
+          Your generous donation will directly support our mission to provide essential resources and opportunities to underserved communities. It will help us deliver critical services, empower individuals, and foster sustainable change.
+          </p>
+        </div>
+      </section>
+      <!-- Section 2 -->
+       <section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Our Causes</h2>
+
+    <div class="row g-4 justify-content-center justify-content-lg-around">
+
+      <!-- Card 1 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 border-0 prod">
+          <img src="./images/con1.png"
+               class="card-img-top img-fluid"
+               alt="">
+          <div class="card-body">
+            <h6 class="mb-2 fw-bold">Education for Children</h6>
+            <p class="mb-0 lh-lg text-secondary">
+              Providing quality education and resources to underprivileged
+              children, ensuring they have the opportunity to succeed.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 border-0 prod">
+          <img src="./images/con2.png"
+               class="card-img-top img-fluid"
+               alt="">
+          <div class="card-body">
+            <h6 class="mb-2 fw-bold">Medical Support</h6>
+            <p class="mb-0 lh-lg text-secondary">
+              Offering medical assistance and healthcare support to those
+              in need, ensuring access to essential medical services.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 border-0 prod">
+          <img src="./images/con3.png"
+               class="card-img-top img-fluid"
+               alt="">
+          <div class="card-body">
+            <h6 class="mb-2 fw-bold">Food & Shelter</h6>
+            <p class="mb-0 lh-lg text-secondary">
+              Providing nutritious food and safe shelter to those in need,
+              ensuring their basic survival and dignity.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+     
+      <!-- CTA Section -->
+      <section class="py-5">
+         <h2 class="text-center mb-4 fw-bold">  Your Support Can Go Even Further</h2>
+        <div
+          class="container d-flex justify-content-center gap-4 align-items-center"
+        >
+          <button class="btn btn-success px-5 py-3">Donate Again</button>
+          <button class="btn border border-secondary px-5 py-3">
+            Share This Cause
+          </button>
+         
+        </div>
+      </section>
+     
+      <p class="text-muted text-center">Consider making a recurring donation to ensure continuous support for our programs. Share our cause with your friends and family to help us reach more people.</p>
+
+      <!-- Section 4 -->
+      <section class="py-5">
+        <h2 class="text-center mb-5 fw-bold">Stay Connected</h2>
+        <div class="container d-flex justify-content-center align-items-center">
+          
+  <div class="col-12 col-md-6 col-lg-4">
+              <div class="card h-100 border-0 w-100 mb-5 shadow-sm p-3">
+               Receive Email Messages
+            </div>
+          <button class="btn btn-light border mb-5 border-secondary text-dark rounded  justify-content-center align-items-center">Become A Volunteer</button>
+          <p class="text-muted text-center">From all of us at Hope Foundation — thank you for believing in humanity.</p>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="py-4 text-muted" style="background-color: #dbdee3">
+      <div class="container text-center">
+        <div class="d-flex justify-content-around mb-3">
+          <span>About Us</span>
+          <span>Our Programs</span>
+          <span>Volunteer</span>
+          <span>Donate</span>
+        </div>
+        <div class="d-flex gap-3 fs-6 justify-content-center mb-3">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-linkedin"></i>
+        </div>
+        <div>© 2026 HopeHands Foundation. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

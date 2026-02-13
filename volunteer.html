@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ration Card Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <style>
+      body {
+        background-color: #f7fafc;
+        font-family: "Inter", sans-serif;
+      }
+      .btn-container {
+        margin-top: 50px;
+      }
+      .btn-navy {
+        background-color: #373c7d;
+        color: #fff;
+      }
+
+      .btn-navy:hover {
+        background-color: #2f346b;
+        color: #fff;
+      }
+
+      .hero {
+        height: 80vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+          url("./images/vol-hero.png") no-repeat;
+        background-size: cover;
+        background-position: center;
+        border-radius: 15px;
+      }
+      .logo-img {
+        width: 40px;
+        height: 45px;
+        object-fit: contain;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav
+        class="navbar navbar-expand-lg card-shadow-sm"
+        style="background-color: #f7fafc"
+      >
+        <div class="container">
+          <a
+            class="navbar-brand d-flex align-items-center gap-2 rounded-pill"
+            href="#"
+          >
+            <img
+              src="./images/logo.jpg"
+              class="rounded-pill logo-img"
+              alt="logo"
+            />
+            <span class="fw-bold">HopeHands Foundation</span>
+          </a>
+
+          <div class="collapse navbar-collapse justify-content-end">
+            <ul class="navbar-nav align-items-center gap-3">
+              <li class="nav-item">
+                <a class="nav-link" href="./index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./causes.html">Causes</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./donate.html">Donate</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./contact.html">Contact</a>
+              </li>
+              <li class="nav-item">
+                <button class="btn btn-navy px-4">
+                  <a
+                    href="./volunteer.html"
+                    class="text-white text-decoration-none"
+                    >Donate Now</a
+                  >
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Hero Section -->
+    <main>
+      <section
+        class="hero d-flex align-items-center justify-content-center text-center text-white p-2"
+      >
+        <div class="container">
+          <h1 class="fw-bold mb-3">Be the Change, Become A Volunteer</h1>
+          <p class="mb-4">
+            Your time, skills, and compassion can bring real change to lives
+            that need support.
+          </p>
+          <div class="d-flex justify-content-center gap-3 btn-container">
+            <button class="btn btn-navy px-4 py-2">Join as a Volunteer</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1 -->
+      <section class="py-5">
+        <div class="container">
+          <h2 class="fw-bold mb-3">Volunteer Program Introduction</h2>
+          <p>
+            At HopeHands Foundation, volunteers are the heart of everything we
+            do. Whether you have time, skills, or simply a kind heart, your
+            contribution can help us reach more lives and create lasting impact.
+          </p>
+        </div>
+      </section>
+      <!-- Section 2 -->
+      <section style="width: 100vw; height: 60vh">
+        <div class="container h-100 p-0">
+          <img
+            src="./images/vol-team.png"
+            alt=""
+            class="w-100 h-100 object-fit-cover"
+          />
+        </div>
+      </section>
+
+      <section class="container py-4">
+        <h2 class="fw-bold mb-3">Ways You Can Help</h2>
+        <div class="row g-3 justify-content-center">
+          <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+            <div
+              class="d-flex align-items-center justify-content-center gap-2 border border-danger text-danger p-3 rounded h-100"
+            >
+              <i class="fa-solid fa-graduation-cap"></i>
+              <p class="mb-0">Education Support</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+            <div
+              class="d-flex align-items-center justify-content-center gap-2 border border-primary text-primary p-3 rounded h-100"
+            >
+              <i class="fa-solid fa-stethoscope"></i>
+              <p class="mb-0">Medical Assistance</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+            <div
+              class="d-flex align-items-center justify-content-center gap-2 border border-success text-success p-3 rounded h-100"
+            >
+              <i class="fa-solid fa-truck"></i>
+              <p class="mb-0">Food Distribution</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+            <div
+              class="d-flex align-items-center justify-content-center gap-2 border border-warning text-warning p-3 rounded h-100"
+            >
+              <i class="fa-solid fa-calendar"></i>
+              <p class="mb-0">Event Coordination</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+            <div
+              class="d-flex align-items-center justify-content-center gap-2 border border-info text-info p-3 rounded h-100"
+            >
+              <i class="fa-solid fa-globe"></i>
+              <p class="mb-0">Online/Remote Volunteering</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container py-5">
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <form class="needs-validation" novalidate>
+              <!-- Name -->
+              <div class="mb-3">
+                <input
+                  type="text"
+                  class="form-control bg-light rounded-3"
+                  placeholder="Name"
+                  required
+                />
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+
+              <!-- Email -->
+              <div class="mb-3">
+                <input
+                  type="email"
+                  class="form-control bg-light rounded-3"
+                  placeholder="Email"
+                  required
+                />
+                <div class="invalid-feedback">Please enter a valid email.</div>
+              </div>
+
+              <!-- Mobile -->
+              <div class="mb-3">
+                <input
+                  type="tel"
+                  class="form-control bg-light rounded-3"
+                  placeholder="Mobile No"
+                  pattern="[0-9]{10}"
+                  required
+                />
+                <div class="invalid-feedback">
+                  Please enter a valid 10-digit mobile number.
+                </div>
+              </div>
+
+              <!-- Type of Volunteering -->
+              <div class="mb-3">
+                <select class="form-select bg-light rounded-3" required>
+                  <option value="" selected disabled>
+                    Type of Volunteering
+                  </option>
+                  <option>Teaching</option>
+                  <option>Medical Support</option>
+                  <option>Event Management</option>
+                  <option>Community Service</option>
+                </select>
+                <div class="invalid-feedback">
+                  Please select volunteering type.
+                </div>
+              </div>
+
+              <!-- Period -->
+              <div class="mb-3">
+                <select class="form-select bg-light rounded-3" required>
+                  <option value="" selected disabled>Period</option>
+                  <option>1 Month</option>
+                  <option>3 Months</option>
+                  <option>6 Months</option>
+                  <option>1 Year</option>
+                </select>
+                <div class="invalid-feedback">Please select a period.</div>
+              </div>
+
+              <!-- Submit -->
+              <button class="btn btn-dark w-100 rounded-3" type="submit">
+                Submit
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="py-5">
+        <div
+          class="container d-flex justify-content-center gap-4 align-items-center mb-4"
+        >
+          <button id="volunteerBtn" class="btn btn-navy px-5 py-3">
+            Become A Volunteer
+          </button>
+        </div>
+        <p class="text-muted text-center">
+          We respect your time and privacy. Our team will contact you soon.
+        </p>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="py-4 text-muted" style="background-color: #dbdee3">
+      <div class="container text-center">
+        <div class="d-flex justify-content-around mb-3">
+          <span>About Us</span>
+          <span>Our Programs</span>
+          <span>Volunteer</span>
+          <span>Donate</span>
+        </div>
+        <div class="d-flex gap-3 fs-6 justify-content-center mb-3">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-linkedin"></i>
+        </div>
+        <div>© 2026 HopeHands Foundation. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      (() => {
+        "use strict";
+        const forms = document.querySelectorAll(".needs-validation");
+        const btn = document.getElementById("volunteerBtn");
+
+        btn.addEventListener("click", function () {
+          this.textContent = "You are added to our team";
+          this.disabled = true;
+        });
+        Array.from(forms).forEach((form) => {
+          form.addEventListener(
+            "submit",
+            (event) => {
+              if (!form.checkValidity()) {
+                event.preventDefault();
+                event.stopPropagation();
+              }
+              form.classList.add("was-validated");
+            },
+            false,
+          );
+        });
+      })();
+    </script>
+  </body>
+</html>

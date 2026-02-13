@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ration Card Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <style>
+      body {
+        background-color: #f7fafc;
+        font-family: "Inter", sans-serif;
+      }
+      .btn-container {
+        margin-top: 50px;
+      }
+      .btn-navy {
+        background-color: #373c7d;
+        color: #fff;
+      }
+
+      .btn-navy:hover {
+        background-color: #2f346b;
+        color: #fff;
+      }
+
+      .hero {
+        height: 80vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.8)),
+          url("./images/home.png") no-repeat;
+        background-size: cover;
+        background-position: center;
+        border-radius: 15px;
+      }
+      .logo-img {
+        width: 40px;
+        height: 45px;
+        object-fit: contain;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav
+        class="navbar navbar-expand-lg card-shadow-sm"
+        style="background-color: #f7fafc"
+      >
+        <div class="container">
+          <a
+            class="navbar-brand d-flex align-items-center gap-2 rounded-pill"
+            href="#"
+          >
+            <img
+              src="./images/logo.jpg"
+              class="rounded-pill logo-img"
+              alt="logo"
+            />
+            <span class="fw-bold">HopeHands Foundation</span>
+          </a>
+
+          <div class="collapse navbar-collapse justify-content-end">
+            <ul class="navbar-nav align-items-center gap-3">
+              <li class="nav-item">
+                <a class="nav-link" href="./index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./causes.html">Causes</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./donate.html">Donate</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./contact.html">Contact</a>
+              </li>
+              <li class="nav-item">
+                <button class="btn btn-navy px-4">
+                  <a
+                    href="./volunteer.html"
+                    class="text-white text-decoration-none"
+                    >Donate Now</a
+                  >
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Hero Section -->
+    <main>
+      <section
+        class="hero d-flex align-items-center justify-content-center text-center text-white p-2"
+      >
+        <div class="container">
+          <h1 class="fw-bold mb-3">Together, We can Change Lives</h1>
+          <p class="mb-4">
+            Your kindness today can bring hope, health, and happiness to someone
+            in need.
+          </p>
+          <div class="d-flex justify-content-center gap-3 btn-container">
+            <button class="btn btn-navy px-4 py-2">Download Now</button>
+            <button class="btn btn-light border border-dark px-4 py-2">
+              <a href="./volunteer.html" class="text-decoration-none text-dark">
+                Become a Volunteer</a
+              >
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1 -->
+      <section class="py-5">
+        <div class="container text-center">
+          <h2 class="fw-bold mb-3">Our Mission</h2>
+          <p>
+            At HopeHands Foundation, our mission is to empower communities and
+            transform lives through compassionate action and sustainable
+            solutions. We are dedicated to providing essential resources,
+            fostering education, and promoting well-being for those facing
+            adversity. Together, we strive to build a brighter future, one hand
+            at a time.
+          </p>
+        </div>
+      </section>
+      <!-- Section 2 -->
+      <section class="py-5">
+        <div class="container">
+          <h2 class="text-center mb-4 fw-bold">Our Causes</h2>
+
+          <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 border-0 prod">
+                <img
+                  src="./images/c1.png"
+                  class="card-img-top product-img"
+                  alt="Bread"
+                />
+                <div class="card-body">
+                  <h6 class="mb-2 fw-bold">Education for Children</h6>
+                  <p class="mb-0 lh-lg" style="color: #667085">
+                    Providing quality education and resources to underprivileged
+                    children, ensuring they have the opportunity to succeed.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 border-0 prod">
+                <img
+                  src="./images/c2.png"
+                  class="card-img-top product-img"
+                  alt="Bread"
+                />
+                <div class="card-body">
+                  <h6 class="mb-2 fw-bold">Medical Support</h6>
+                  <p class="mb-0 lh-lg" style="color: #667085">
+                    Offering medical assistance and healthcare support to those
+                    in need, ensuring access to essential medical services.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 border-0 prod">
+                <img
+                  src="./images/c3.png"
+                  class="card-img-top product-img"
+                  alt="Bread"
+                />
+                <div class="card-body">
+                  <h6 class="mb-2 fw-bold">Food & Shelter</h6>
+                  <p class="mb-0 lh-lg" style="color: #667085">
+                    Providing nutritious food and safe shelter to those in need,
+                    ensuring their basic survival and dignity.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 border-0 prod">
+                <img
+                  src="./images/c4.png"
+                  class="card-img-top product-img"
+                  alt="Bread"
+                />
+                <div class="card-body">
+                  <h6 class="mb-2 fw-bold">Disaster Relief</h6>
+                  <p class="mb-0 lh-lg" style="color: #667085">
+                    Providing emergency relief and support during natural
+                    disasters, ensuring affected communities receive timely
+                    assistance.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- CTA Section -->
+      <section class="py-5">
+        <div
+          class="container d-flex justify-content-center gap-4 align-items-center"
+        >
+          <button class="btn btn-navy px-5 py-3">Donate</button>
+          <button class="btn border border-secondary px-5 py-3">
+            Learn More
+          </button>
+        </div>
+      </section>
+      <!-- Section 3 -->
+      <section class="py-5">
+        <div class="container">
+          <h2 class="text-center mb-4 fw-bold">Impact Section</h2>
+          <div class="row g-4 text-center">
+            <!-- Card 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div
+                class="card h-100 border-0 shadow-sm"
+                style="background-color: #f2f2f5"
+              >
+                <div class="card-body">
+                  <h5 class="fw-bold mb-2">Volunteers</h5>
+                  <p class="mb-0 fs-5 fw-semibold text-muted">500+</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div
+                class="card h-100 border-0 shadow-sm"
+                style="background-color: #f2f2f5"
+              >
+                <div class="card-body">
+                  <h5 class="fw-bold mb-2">Donations</h5>
+                  <p class="mb-0 fs-5 fw-semibold text-muted">1200+</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div
+                class="card h-100 border-0 shadow-sm"
+                style="background-color: #f2f2f5"
+              >
+                <div class="card-body">
+                  <h5 class="fw-bold mb-2">Lives Impacted</h5>
+                  <p class="mb-0 fs-5 fw-semibold text-muted">10,000+</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4 -->
+      <section class="py-5">
+        <div class="container">
+          <h2 class="text-center mb-5 fw-bold">Stories/Testimonials</h2>
+
+          <div class="row g-4">
+            <!-- Testimonial Card 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card h-100 border-0 shadow-sm p-3">
+                <!-- 1️⃣ User Info -->
+                <div class="row align-items-center mb-3">
+                  <div class="col-3">
+                    <img
+                      src="./images/user1.png"
+                      alt="User"
+                      class="img-fluid rounded-circle"
+                    />
+                  </div>
+                  <div class="col-9">
+                    <div class="fw-semibold">Ananya Sharma</div>
+                    <div class="text-muted small">12 Jan 2026</div>
+                  </div>
+                </div>
+
+                <!-- 2️⃣ Rating + Message -->
+                <div class="mb-3">
+                  <div class="mb-2 text-dark">★★★★★</div>
+                  <p class="mb-0 text-muted">
+                    "HopeHands Foundation has truly made a difference in my
+                    life. Their support helped me get back on my feet during a
+                    difficult time."
+                  </p>
+                </div>
+
+                <!-- 3️⃣ Like / Dislike -->
+                <div class="d-flex gap-4 text-muted small">
+                  <div>
+                    <i class="fa-regular fa-thumbs-up"></i> <span>120</span>
+                  </div>
+                  <div>
+                    <i class="fa-regular fa-thumbs-down"></i> <span>4</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial Card 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="row align-items-center mb-3">
+                  <div class="col-3">
+                    <img
+                      src="./images/user2.png"
+                      alt="User"
+                      class="img-fluid rounded-circle"
+                    />
+                  </div>
+                  <div class="col-9">
+                    <div class="fw-semibold">Rahul Verma</div>
+                    <div class="text-muted small">28 Feb 2026</div>
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <div class="mb-2 text-dark">★★★★★</div>
+                  <p class="mb-0 text-muted">
+                    "Volunteering with HopeHands has been an incredibly
+                    rewarding experience. Seeing the impact we make is truly
+                    inspiring."
+                  </p>
+                </div>
+
+                <div class="d-flex gap-4 text-muted small">
+                  <div>
+                    <i class="fa-regular fa-thumbs-up"></i> <span>95</span>
+                  </div>
+                  <div>
+                    <i class="fa-regular fa-thumbs-down"></i> <span>2</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial Card 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="row align-items-center mb-3">
+                  <div class="col-3">
+                    <img
+                      src="./images/user3.png"
+                      alt="User"
+                      class="img-fluid rounded-circle"
+                    />
+                  </div>
+                  <div class="col-9">
+                    <div class="fw-semibold">Meera Iyer</div>
+                    <div class="text-muted small">05 Mar 2026</div>
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <div class="mb-2 text-dark">★★★★★</div>
+                  <p class="mb-0 text-muted">
+                    "The dedication and compassion of HopeHands Foundation are
+                    unmatched. They are a beacon of hope for so many."
+                  </p>
+                </div>
+
+                <div class="d-flex gap-4 text-muted small">
+                  <div>
+                    <i class="fa-regular fa-thumbs-up"></i> <span>140</span>
+                  </div>
+                  <div>
+                    <i class="fa-regular fa-thumbs-down"></i> <span>1</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="py-4 text-muted" style="background-color: #dbdee3">
+      <div class="container text-center">
+        <div class="d-flex justify-content-around mb-3">
+          <span>About Us</span>
+          <span>Our Programs</span>
+          <span>Volunteer</span>
+          <span>Donate</span>
+        </div>
+        <div class="d-flex gap-3 fs-6 justify-content-center mb-3">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-linkedin"></i>
+        </div>
+        <div>© 2026 HopeHands Foundation. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
